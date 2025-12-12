@@ -1,0 +1,20 @@
+{
+  "classifier": {
+    "accuracy": 0.68,
+    "ambiguous_accuracy": 0.35294117647058826,
+    "avg_time": 1.0,
+    "throughput": 35.30583252268417,
+    "n_ambiguous": 34
+  },
+  "pomdp": {
+    "accuracy": 0.88,
+    "ambiguous_accuracy": 0.7058823529411765,
+    "avg_time": 3.56,
+    "throughput": 21.580510695945453,
+    "n_ambiguous": 34
+  },
+  "n_trials": 100,
+  "base_snr": 2.0,
+  "ambiguous_snr": 0.5,
+  "ambiguous_prob": 0.3
+}
